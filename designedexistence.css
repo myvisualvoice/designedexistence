@@ -132,6 +132,30 @@ footer {
     color: #191970;
 }
 
+section > h3.big {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+/*    overflow: hidden;*/
+}
+
+section > h3.big > span:first-of-type {
+    width: 17%;
+/*
+    display: inline-block; 
+    float: left; 
+*/
+}
+    
+section > h3.big > span:last-of-type {
+    width: 82.5%;
+/*
+    display: inline-block; 
+    float: left; 
+*/
+    
+}
+
 @media (max-width: 680px) {
     
     header {
@@ -206,9 +230,17 @@ footer {
         margin-right: auto;
         width: 96.5%;
     }
-
+    
     .big {
         padding-right: 5%;
+    }
+    
+    section > h3.big > span:first-of-type {
+        width: 24%;
+    }
+
+    section > h3.big > span:last-of-type {
+        width: 75%;
     }
 
 }
